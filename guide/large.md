@@ -144,3 +144,5 @@ The first generator is present everywhere. Every contracted step is to the left 
 Along the first comparison $u$ goes to $(u,0)$. Along the second, $(u,v)$ goes to $u+v$. The composite is the identity. All maps follow from inclusion of generators and passage to the quotient, so the two routes around every grid square agree.
 
 These queries use only the cuts, the one rectangle and the three birth records. For arbitrary overlapping rectangles, determining a component or comparing two labels can require more work. A short file by itself gives no bound on the cost of those operations.
+
+The implementation guide explains how to [index joins](../implementation/reading.md#joins-without-listing-the-image), [count components using intervals](../implementation/intervals.md) and [compare two labels](../implementation/collapse.md#searching-for-one-comparison).

@@ -2,7 +2,7 @@
 
 Fenc (`.fenc`) is a standalone file format for finite encodings of persistence modules. A file describes a module on a finite partially ordered set and specifies how to recover the spaces and maps at the original grades.
 
-[File format manual](FORMAT.md) · [Specifications and grammars](spec/README.md) · [Examples](examples/README.md) · [Guides](#guides) · [Conformance](conformance/README.md)
+[File format manual](FORMAT.md) · [Specifications and grammars](spec/README.md) · [Examples](examples/README.md) · [Guides](#guides) · [Conformance](conformance/README.md) · [Implementation](implementation/README.md)
 
 ## A finite encoding of an interval
 
@@ -73,6 +73,8 @@ For a direct comparison of the two ways to store an encoding, see [the same five
 | How can a small file describe a large poset? | [Ranges, joins and contractions](guide/large.md) |
 
 For the record syntax, see the [file format manual](FORMAT.md). The [specification index](spec/README.md) collects the mathematical conditions and grammars. The [conformance data](conformance/README.md) give expected results for the examples and explain which files a reader should reject.
+
+The [implementation guide](implementation/README.md) gives algorithms for reading, checking and writing encodings, including how to answer queries without listing the entire target.
 
 ## Contributions
 

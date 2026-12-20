@@ -40,3 +40,7 @@ For instance, `["a","c",1,[[6]]]` in [finite.json](answer-keys/finite.json) test
 - `unsupported` contains an [unrecognized selector](unsupported/) in one of the four parts. A reader must distinguish an unknown language from a malformed file in a known language.
 
 A reader that implements only some of the specified languages should report which ones it supports. A reader that stopped after parsing, exceeded a resource limit or checked only selected points must not report full validation. See [implementations](../spec/fenc.md#5-implementations).
+
+## Testing a choice of algorithm
+
+[staircase.fenc](../examples/plane/staircase.fenc) and [detour.fenc](../examples/plane/detour.fenc) have the same labels and maps. Only the first satisfies the assumptions of the [interval method](../implementation/intervals.md). Applying the counting formula without those checks gives the wrong answer for [perimeter.fenc](../examples/plane/perimeter.fenc). The [general construction](../implementation/collapse.md) works on all three files.

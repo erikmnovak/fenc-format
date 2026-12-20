@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="397" viewBox="0 0 836 397" role="img" aria-labelledby="title desc">
+<title id="title">Two descriptions of the same three labels</title>
+<desc id="desc">Cells in a three by three grid have labels a, b or c. Solid segments are contracted steps. The highlighted vertical step in the middle column can be replaced by a path around the right side of the same square.</desc>
+<rect width="836" height="397" fill="#fbfcfe" rx="14"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<path d="M418 24 L418 372" fill="none" stroke="#dee7ed" stroke-width="2" stroke-linejoin="round"/>
+<text x="214" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#142947">staircase.fenc</text>
+<text x="111" y="327" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">1</text>
+<text x="60" y="279" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">1</text>
+<text x="214" y="327" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">2</text>
+<text x="60" y="186" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">2</text>
+<text x="317" y="327" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">3</text>
+<text x="60" y="93" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">3</text>
+<path d="M111 180 L111 87" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M111 180 L214 180" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M111 87 L214 87" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M214 180 L214 87" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M214 273 L317 273" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M317 273 L317 180" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M317 180 L214 180" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M214 273 L214 180" fill="none" stroke="#a34410" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="111" cy="273" r="20" fill="#dce1ff" stroke="#3644a5" stroke-width="2"/>
+<text x="111" y="280" text-anchor="middle" font-size="21" font-weight="700" fill="#3644a5">a</text>
+<circle cx="111" cy="180" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="111" y="187" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="111" cy="87" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="111" y="94" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="214" cy="273" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="214" y="280" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="214" cy="180" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="214" y="187" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="214" cy="87" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="214" y="94" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="317" cy="273" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="317" y="280" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="317" cy="180" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="317" y="187" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="317" cy="87" r="20" fill="#dce1ff" stroke="#3644a5" stroke-width="2"/>
+<text x="317" y="94" text-anchor="middle" font-size="21" font-weight="700" fill="#3644a5">c</text>
+<text x="214" y="370" text-anchor="middle" font-size="19" font-weight="700" fill="#a34410">Cross directly in column 2.</text>
+<text x="631" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#142947">detour.fenc</text>
+<text x="528" y="327" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">1</text>
+<text x="477" y="279" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">1</text>
+<text x="631" y="327" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">2</text>
+<text x="477" y="186" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">2</text>
+<text x="734" y="327" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">3</text>
+<text x="477" y="93" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">3</text>
+<path d="M528 180 L528 87" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M528 180 L631 180" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M528 87 L631 87" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M631 180 L631 87" fill="none" stroke="#086b64" stroke-width="5" stroke-linejoin="round"/>
+<path d="M631 273 L734 273" fill="none" stroke="#a34410" stroke-width="7" stroke-linejoin="round"/>
+<path d="M734 273 L734 180" fill="none" stroke="#a34410" stroke-width="7" stroke-linejoin="round"/>
+<path d="M734 180 L631 180" fill="none" stroke="#a34410" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="528" cy="273" r="20" fill="#dce1ff" stroke="#3644a5" stroke-width="2"/>
+<text x="528" y="280" text-anchor="middle" font-size="21" font-weight="700" fill="#3644a5">a</text>
+<circle cx="528" cy="180" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="528" y="187" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="528" cy="87" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="528" y="94" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="631" cy="273" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="631" y="280" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="631" cy="180" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="631" y="187" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="631" cy="87" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="631" y="94" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="734" cy="273" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="734" y="280" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="734" cy="180" r="20" fill="#c9eee7" stroke="#086b64" stroke-width="2"/>
+<text x="734" y="187" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">b</text>
+<circle cx="734" cy="87" r="20" fill="#dce1ff" stroke="#3644a5" stroke-width="2"/>
+<text x="734" y="94" text-anchor="middle" font-size="21" font-weight="700" fill="#3644a5">c</text>
+<text x="631" y="370" text-anchor="middle" font-size="19" font-weight="700" fill="#a34410">Go around the square.</text>
+</g>
+</svg>

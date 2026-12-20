@@ -1,6 +1,6 @@
 # Fenc specifications
 
-[File format manual](../FORMAT.md) · [Examples](../examples/README.md) · [Conformance](../conformance/README.md)
+[File format manual](../FORMAT.md) · [Examples](../examples/README.md) · [Conformance](../conformance/README.md) · [Implementation](../implementation/README.md)
 
 Start with the [four parts and allowed combinations](fenc.md#2-records). The [file grammar](fenc.ebnf) uses the productions linked below. Check the counts, dimensions and mathematical conditions in the text as well as the grammar.
 

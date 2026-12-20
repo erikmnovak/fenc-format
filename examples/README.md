@@ -44,6 +44,11 @@ Every link below opens a complete file. The [manual](../FORMAT.md) describes the
 | [explicit.fenc](plane/explicit.fenc) | The same five labels and all their maps can be written with lists and matrices. |
 | [projected.fenc](plane/projected.fenc) | Two incomparable representatives have comparable labels. |
 | [transport.fenc](plane/transport.fenc) | Contracting an invertible step requires division by two. |
+| [staircase.fenc](plane/staircase.fenc) | Seven of the nine cells form one connected component with two fully contracted squares. |
+| [detour.fenc](plane/detour.fenc) | Omitting one vertical contraction leaves the same labels and maps. |
+| [perimeter.fenc](plane/perimeter.fenc) | Nine contracted steps join nine cells into one component without completing a unit square. |
+
+[Counting by intervals](../implementation/intervals.md) explains how the last three files test the assumptions behind a formula for the number of labels.
 
 ## Large posets
 
