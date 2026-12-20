@@ -87,7 +87,13 @@ Require identities within a fiber, equal maps for repeated witnesses and equal c
 There are three different comparisons one can make between files.
 
 1. **Equality of stored data.** Compare the selected forms and their data after parsing, expanding list shorthand and interpreting scalars. Ignore comments, layout and equivalent spellings of numbers. Preserve names, declaration order, intermediate assignments and the selected source, target, classifier and diagram forms. Compare declared orders by their closures, axes by their expanded tests, maps by endpoints and matrices by entries. Compare formulas as parsed expressions. Preserve the sequence of cases, contractions, generators and relations. Within a linear relation compare coefficients by generator index. Within an embedded Fringe body use its presentation equality. Identical bytes are sufficient but unnecessary.
-2. **Isomorphism of encodings over a fixed source and field.** For $(P,\pi,N)$ and $(P',\pi',N')$ require an order isomorphism $h:P\to P'$ with $h\pi=\pi'$ and isomorphisms $B_a:N_a\to N'_{h(a)}$ satisfying $B_bN_{ab}=N'_{h(a),h(b)}B_a$ for every $a\le b$. This includes unused vertices.
+2. **Isomorphism of encodings over a fixed source and field.** For $(P,\pi,N)$ and $(P',\pi',N')$ require an order isomorphism $h:P\to P'$ with $h\pi=\pi'$. At every label $a$, including unused labels, require a linear isomorphism $B_a$ compatible with every comparison. In symbols,
+
+   ```math
+   B_a:N_a\longrightarrow N'_{h(a)},\qquad
+   B_bN_{ab}=N'_{h(a),h(b)}B_a\quad(a\le b).
+   ```
+
 3. **Isomorphism of pullbacks.** Require a natural isomorphism of the two diagrams on $Q$. It need not arise from any correspondence between the target vertices. [Removing two labels](../guide/compression.md) changes the encoding while preserving its pullback up to isomorphism.
 
 For example, the [implicit](../examples/plane/joins.fenc) and [explicit](../examples/plane/explicit.fenc) descriptions of a diagram on five labels give isomorphic encodings. Their classifier and diagram forms differ, so their stored data differ. The [conversion](../guide/large.md#writing-the-same-encoding-explicitly) identifies each label and matrix.

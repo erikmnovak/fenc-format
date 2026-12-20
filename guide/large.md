@@ -61,7 +61,11 @@ At a cell collect the birth indices of all available generators and relations. I
 
 ![Nine grid cells have five distinct labels. The two generator labels have dimension one, their join has dimension two and the final relation leaves dimension one.](../diagrams/joins.svg)
 
-For example, $(3,2)$ has both generators and no relation. Their birth indices have join $(2,2)$, so these two cells have the same label. At $(3,3)$ the relation identifies $e_2$ with $e_1$. The map from label $(2,2)$ to label $(3,3)$ sends $(u,v)$ to $u+v$. Its matrix is $\begin{pmatrix}1&1\end{pmatrix}$.
+For example, $(3,2)$ has both generators and no relation. Their birth indices have join $(2,2)$, so these two cells have the same label. At $(3,3)$ the relation identifies $e_2$ with $e_1$. The map from label $(2,2)$ to label $(3,3)$ sends $(u,v)$ to $u+v$. In these bases the matrix is
+
+```math
+\begin{pmatrix}1&1\end{pmatrix}.
+```
 
 The [counting rule for joins](../spec/classifiers/planar.md#counting-without-listing-the-labels) uses the first occupied position in each row and column. It can count the distinct labels without constructing the grid.
 
