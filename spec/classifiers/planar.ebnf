@@ -1,0 +1,6 @@
+/* See planar.md. Import axes from classifier.ebnf, lexical rules
+   from ../fenc.ebnf. Both choices use the same grid as diagram quotient. */
+joins          ::= 'classifier' H 'joins' EOL axes
+collapse       ::= 'classifier' H 'collapse' EOL axes
+                   'contracts' H natural EOL contraction*
+contraction    ::= name H span H span EOL

@@ -1,0 +1,19 @@
+fenc
+field Fp 2
+parameters x y
+
+target image
+classifier collapse
+axis x range 0 1 499999
+axis y range 0 1 499999
+contracts 1
+  x 1..100001 1..500000
+
+diagram quotient
+generators 2
+  1 1
+  100002 1
+relations 1
+  100002 250002 2
+    1 1
+    2 1

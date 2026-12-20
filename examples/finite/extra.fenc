@@ -1,0 +1,18 @@
+fenc finite
+field Q
+vertices u v
+relations 0
+
+target
+vertices a b unused
+relations 1
+  a b
+
+classifier table
+labels a b
+
+diagram matrices
+dimensions 1 1 2
+maps 1
+map a b
+matrix identity

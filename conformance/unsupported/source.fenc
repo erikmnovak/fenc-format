@@ -1,0 +1,21 @@
+fenc org.example.grades
+field Q
+vertices p q r s
+relations 2
+  p q
+  r s
+
+target
+vertices a b c
+relations generated
+
+classifier table
+labels a b b c
+
+diagram matrices
+dimensions 1 1 1
+maps 2
+map a b
+matrix constant 2
+map b c
+matrix constant 3

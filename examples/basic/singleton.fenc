@@ -1,0 +1,14 @@
+fenc
+field Q
+parameters t
+
+target cells
+classifier cuts
+axis t (
+  >= 1/2
+  > 1/2
+)
+
+diagram matrices
+dimensions 0 1 0
+maps 0

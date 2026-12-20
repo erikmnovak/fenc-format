@@ -1,0 +1,27 @@
+/* Fenc core. See fenc.md. Read logical records after removing comments
+   and joining permitted continuations. Terminate the last record at EOF.
+   Single quotes mark literals. Postfix ?, * and + mean optional, zero
+   or more, and one or more. Spaces within tokens are forbidden.
+   Import source from domains/source.ebnf, target and order rules from
+   target.ebnf, classifier from classifiers/classifier.ebnf and diagram
+   from diagrams/diagram.ebnf. Check record counts, matrix shapes and compatible choices separately. */
+
+document       ::= source target classifier diagram
+field          ::= 'field' H ('Q' | 'Fp' H positive) EOL
+name           ::= [A-Za-z_] [A-Za-z_0-9]* /* except true false and or not */
+vertex         ::= name | positive
+natural        ::= [0-9]+
+positive       ::= '0'* [1-9] [0-9]*
+integer        ::= ('+' | '-')? natural
+rational       ::= integer ('/' positive)?
+scalar         ::= rational /* integer only over Fp */
+span           ::= positive '..' positive
+names          ::= name (H name)*
+names_list     ::= names | '(' H? names H? ')'
+empty          ::= '(' H? ')'
+H              ::= (#x20 | #x9)+
+/* EOL is a logical record terminator. The following rules identify
+   selectors before dispatch. See fenc.md section 6. */
+selector       ::= word | extension
+word           ::= [a-z] [a-z0-9-]*
+extension      ::= word ('.' word)+

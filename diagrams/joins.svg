@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="945" height="428" viewBox="0 0 945 428" role="img" aria-labelledby="title desc">
+<title id="title">Nine cells and five labels</title>
+<desc id="desc">The classifier keeps a generator or relation as soon as its birth cell is reached. Join the present birth cells to find the representative.</desc>
+<rect width="945" height="428" fill="#fbfcfe" rx="14"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="244" y="36" text-anchor="middle" font-size="23" font-weight="700" fill="#142947">Label of each cell</text>
+<text x="716" y="36" text-anchor="middle" font-size="23" font-weight="700" fill="#142947">Dimension at each label</text>
+<path d="M481 27 L481 399" fill="none" stroke="#dee7ed" stroke-width="1" stroke-linejoin="round"/>
+<text x="112" y="377" text-anchor="middle" font-size="19" font-weight="400" fill="#465d72">1</text>
+<text x="28" y="314" text-anchor="middle" font-size="19" font-weight="400" fill="#465d72">1</text>
+<rect x="50.5" y="261" width="123" height="92" fill="#dee7ed" rx="9"/>
+<text x="112" y="313.6" text-anchor="middle" font-size="20" font-weight="700" fill="#142947">(1, 1)</text>
+<path d="M83 329 L141 329" fill="none" stroke="#142947" stroke-width="3" stroke-linejoin="round"/>
+<rect x="50.5" y="162" width="123" height="92" fill="#fde6ca" rx="9"/>
+<text x="112" y="214.6" text-anchor="middle" font-size="20" font-weight="700" fill="#a34410">(1, 2)</text>
+<path d="M83 230 L141 230" fill="none" stroke="#a34410" stroke-width="3" stroke-linejoin="round"/>
+<rect x="50.5" y="63" width="123" height="92" fill="#fde6ca" rx="9"/>
+<text x="112" y="115.6" text-anchor="middle" font-size="20" font-weight="700" fill="#a34410">(1, 2)</text>
+<text x="242" y="377" text-anchor="middle" font-size="19" font-weight="400" fill="#465d72">2</text>
+<text x="28" y="215" text-anchor="middle" font-size="19" font-weight="400" fill="#465d72">2</text>
+<rect x="180.5" y="261" width="123" height="92" fill="#c9eee7" rx="9"/>
+<text x="242" y="313.6" text-anchor="middle" font-size="20" font-weight="700" fill="#086b64">(2, 1)</text>
+<path d="M213 329 L271 329" fill="none" stroke="#086b64" stroke-width="3" stroke-linejoin="round"/>
+<rect x="180.5" y="162" width="123" height="92" fill="#dce1ff" rx="9"/>
+<text x="242" y="214.6" text-anchor="middle" font-size="20" font-weight="700" fill="#3644a5">(2, 2)</text>
+<path d="M213 230 L271 230" fill="none" stroke="#3644a5" stroke-width="3" stroke-linejoin="round"/>
+<rect x="180.5" y="63" width="123" height="92" fill="#dce1ff" rx="9"/>
+<text x="242" y="115.6" text-anchor="middle" font-size="20" font-weight="700" fill="#3644a5">(2, 2)</text>
+<text x="372" y="377" text-anchor="middle" font-size="19" font-weight="400" fill="#465d72">3</text>
+<text x="28" y="116" text-anchor="middle" font-size="19" font-weight="400" fill="#465d72">3</text>
+<rect x="310.5" y="261" width="123" height="92" fill="#c9eee7" rx="9"/>
+<text x="372" y="313.6" text-anchor="middle" font-size="20" font-weight="700" fill="#086b64">(2, 1)</text>
+<rect x="310.5" y="162" width="123" height="92" fill="#dce1ff" rx="9"/>
+<text x="372" y="214.6" text-anchor="middle" font-size="20" font-weight="700" fill="#3644a5">(2, 2)</text>
+<rect x="310.5" y="63" width="123" height="92" fill="#efdfef" rx="9"/>
+<text x="372" y="115.6" text-anchor="middle" font-size="20" font-weight="700" fill="#793277">(3, 3)</text>
+<path d="M343 131 L401 131" fill="none" stroke="#793277" stroke-width="3" stroke-linejoin="round"/>
+<text x="243" y="410" text-anchor="middle" font-size="16" font-weight="400" fill="#465d72">Underlined labels represent their own cell.</text>
+<path d="M716 311 L603.833 281.281" fill="none" stroke="#142947" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M599 280 l8.38585 7.39442 l2.5612 -9.66645 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M716 311 L828.167 281.281" fill="none" stroke="#142947" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M833 280 l-10.947 -2.27203 l2.5612 9.66645 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M599 220 L711.21 186.433" fill="none" stroke="#142947" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M716 185 l-11.0135 -1.92429 l2.86597 9.58051 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M833 220 L720.79 186.433" fill="none" stroke="#142947" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M716 185 l8.14753 7.65622 l2.86597 -9.58051 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M716 126 L716 112" fill="none" stroke="#142947" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M716 107 l-5 10 l10 0 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<rect x="629" y="313" width="174" height="50" fill="#dee7ed" rx="9"/>
+<text x="716" y="343.94" text-anchor="middle" font-size="18" font-weight="700" fill="#142947">(1, 1)    dim 0</text>
+<rect x="511" y="224" width="174" height="50" fill="#c9eee7" rx="9"/>
+<text x="598" y="254.94" text-anchor="middle" font-size="18" font-weight="700" fill="#086b64">(2, 1)    dim 1</text>
+<rect x="747" y="224" width="174" height="50" fill="#fde6ca" rx="9"/>
+<text x="834" y="254.94" text-anchor="middle" font-size="18" font-weight="700" fill="#a34410">(1, 2)    dim 1</text>
+<rect x="629" y="130" width="174" height="50" fill="#dce1ff" rx="9"/>
+<text x="716" y="160.94" text-anchor="middle" font-size="18" font-weight="700" fill="#3644a5">(2, 2)    dim 2</text>
+<rect x="629" y="53" width="174" height="50" fill="#efdfef" rx="9"/>
+<text x="716" y="83.94" text-anchor="middle" font-size="18" font-weight="700" fill="#793277">(3, 3)    dim 1</text>
+<text x="717" y="410" text-anchor="middle" font-size="16" font-weight="400" fill="#465d72">The arrows show the covers.</text>
+</g>
+</svg>

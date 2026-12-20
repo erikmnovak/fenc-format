@@ -1,0 +1,18 @@
+fenc finite
+field Fp 5
+vertices 20000
+relations chain
+
+target
+vertices 2
+relations chain
+
+classifier table
+labels 1*0 2*10000
+
+diagram matrices
+dimensions 2*2
+maps 1
+map 1 2
+matrix diagonal
+  1 -1

@@ -1,0 +1,21 @@
+# 1. Source and field
+fenc
+field Q
+parameters t
+
+# 2. Target
+target
+vertices before inside after
+relations 2
+  before before
+  inside after
+
+# 3. Classifier
+classifier cuts
+axis t >= 0 >= 2
+labels before inside after
+
+# 4. Diagram
+diagram matrices
+dimensions 0 1 0
+maps 0

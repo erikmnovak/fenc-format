@@ -1,0 +1,17 @@
+/* See target.md. Use the lexical rules of fenc.ebnf.
+   A source or a declared target uses finite_order. The generated
+   alternative belongs only to a target. */
+target         ::= 'target' EOL (finite_order | vertices generated)
+                 | 'target' H ('source' | 'cells' | 'image') EOL
+vertices       ::= named | numbered
+named          ::= 'vertices' (H (names_list | empty))? EOL
+numbered       ::= 'vertices' H natural EOL
+finite_order   ::= named counted pair* | numbered (counted generator* | chain | grid)
+counted        ::= 'relations' H natural EOL
+pair           ::= name H name EOL
+generator      ::= positive H positive EOL
+                 | 'chain' H span EOL
+                 | 'pairs' H span H span EOL
+chain          ::= 'relations' H 'chain' EOL
+grid           ::= 'relations' H 'grid' H positive (H positive)* EOL
+generated      ::= 'relations' H 'generated' EOL

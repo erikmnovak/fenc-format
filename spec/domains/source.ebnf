@@ -1,0 +1,7 @@
+/* Import field, names_list and H from ../fenc.ebnf and finite_order
+   from ../target.ebnf. See real.md, lattice.md and finite.md. */
+source         ::= real | lattice | finite
+real           ::= 'fenc' EOL field parameters
+lattice        ::= 'fenc' H 'lattice' EOL field parameters
+finite         ::= 'fenc' H 'finite' EOL field finite_order
+parameters     ::= 'parameters' H names_list EOL

@@ -1,0 +1,20 @@
+fenc
+field Q
+parameters x y
+
+target
+vertices low strip high
+relations generated
+
+classifier regions
+cases 3
+case low = x + y < 0
+case strip = (
+  x + y >= 0 and
+  x + y < 2
+)
+case high = x + y > 2
+
+diagram matrices
+dimensions 0 1 0
+maps 0

@@ -1,0 +1,21 @@
+fenc finite
+field Q
+vertices p q r s
+relations 2
+  p q
+  r s
+
+target
+vertices a b c
+relations generated
+
+classifier table
+labels a b b a
+
+diagram matrices
+dimensions 1 1 1
+maps 2
+map a b
+matrix constant 2
+map b c
+matrix constant 3

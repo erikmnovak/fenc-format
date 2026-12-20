@@ -1,0 +1,19 @@
+fenc lattice
+field Fp 3
+parameters z
+
+target cells
+classifier cuts
+axis z >= -1 > 2
+
+diagram matrices
+dimensions 1 2 1
+maps 2
+map 1 2
+matrix dense
+  1
+  -1
+map 2 3
+matrix sparse 2
+  1 1 1
+  1 2 3

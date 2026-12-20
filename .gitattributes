@@ -1,0 +1,4 @@
+* text=auto
+*.fenc text eol=lf
+conformance/**/*.json text eol=lf
+*.svg text eol=lf

@@ -1,0 +1,35 @@
+fenc
+field Q
+parameters x y
+
+target
+vertices s east north top
+relations generated
+
+classifier cuts
+axis x >= 0
+axis y >= 0
+labels (
+  s    north
+  east top
+)
+
+diagram matrices
+dimensions 1 2 2 2
+maps 4
+map s east
+matrix dense
+  1
+  1
+map s north
+matrix dense
+  0
+  1
+map east top
+matrix dense
+  1 0
+  1 0
+map north top
+matrix dense
+  1 1
+  0 1

@@ -1,0 +1,16 @@
+fenc finite
+field Q
+vertices 6
+relations grid 2 3
+
+target
+vertices 6
+relations 3
+  chain 1..3
+  chain 4..6
+  pairs 1..3 4..6
+
+classifier table
+labels 1..6
+
+diagram constant 1

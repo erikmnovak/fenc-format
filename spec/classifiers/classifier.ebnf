@@ -1,0 +1,20 @@
+/* Import lexical rules from ../fenc.ebnf, joins and collapse from
+   planar.ebnf and formula from the pinned PolynomialQQ grammar in
+   regions.md. See table.md, cuts.md and regions.md. */
+
+classifier     ::= identity | table | cuts | regions | joins | collapse
+identity       ::= 'classifier' H 'identity' EOL
+table          ::= 'classifier' H 'table' EOL assignment
+cuts           ::= 'classifier' H 'cuts' EOL axes assignment?
+axes           ::= axis+
+axis           ::= 'axis' H name (H (tests | '(' H? tests H? ')' | progression))? EOL
+tests          ::= test (H test)*
+test           ::= ('>=' | '>') H rational
+progression    ::= 'range' H rational H rational H positive
+assignment     ::= stage* labels
+stage          ::= 'through' H positive EOL labels
+labels         ::= 'labels' H (items | '(' H? items H? ')' | empty) EOL
+items          ::= item (H item)*
+item           ::= vertex ('*' positive)? | span
+regions        ::= 'classifier' H 'regions' EOL 'cases' H natural EOL case_record*
+case_record    ::= 'case' H vertex H? '=' H? formula EOL

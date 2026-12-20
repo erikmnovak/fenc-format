@@ -1,0 +1,10 @@
+fenc lattice
+field Q
+parameters x y
+
+target cells
+classifier cuts
+axis x range 1 0 999999
+axis y range 1 1 199999
+
+diagram constant 1

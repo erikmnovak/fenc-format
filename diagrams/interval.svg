@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="324" viewBox="0 0 970 324" role="img" aria-labelledby="title desc">
+<title id="title">Changing the assignment at 2</title>
+<desc id="desc">The same three labels give different spaces at the second cut. The green interval includes filled endpoints and excludes hollow ones.</desc>
+<rect width="970" height="324" fill="#fbfcfe" rx="14"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="350" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#142947">before</text>
+<text x="575" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#142947">inside</text>
+<text x="830" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#142947">after</text>
+<text x="25" y="94" text-anchor="start" font-size="20" font-weight="400" fill="#465d72">t ≥ 0</text>
+<text x="25" y="124" text-anchor="start" font-size="20" font-weight="700" fill="#142947">t ≥ 2</text>
+<path d="M446 102 L257.5 102" fill="none" stroke="#465d72" stroke-width="4" stroke-linejoin="round"/>
+<path d="M252 102 l11 5.5 l-0 -11 Z" fill="#465d72" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M456 102 L694 102" fill="none" stroke="#086b64" stroke-width="6" stroke-linejoin="round"/>
+<path d="M706 102 L931.5 102" fill="none" stroke="#465d72" stroke-width="4" stroke-linejoin="round"/>
+<path d="M937 102 l-11 -5.5 l-0 11 Z" fill="#465d72" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="450" cy="102" r="9" fill="#086b64" stroke="#fbfcfe" stroke-width="2"/>
+<circle cx="700" cy="102" r="9" fill="#fbfcfe" stroke="#086b64" stroke-width="2"/>
+<text x="450" y="141" text-anchor="middle" font-size="18" font-weight="400" fill="#465d72">0</text>
+<text x="700" y="141" text-anchor="middle" font-size="18" font-weight="400" fill="#465d72">2</text>
+<text x="575" y="83" text-anchor="middle" font-size="24" font-weight="700" fill="#086b64">[0, 2)</text>
+<text x="330" y="83" text-anchor="middle" font-size="18" font-weight="400" fill="#465d72">zero space</text>
+<text x="826" y="83" text-anchor="middle" font-size="18" font-weight="400" fill="#465d72">zero space</text>
+<text x="25" y="218" text-anchor="start" font-size="20" font-weight="400" fill="#465d72">t ≥ 0</text>
+<text x="25" y="248" text-anchor="start" font-size="20" font-weight="700" fill="#142947">t &gt; 2</text>
+<path d="M446 226 L257.5 226" fill="none" stroke="#465d72" stroke-width="4" stroke-linejoin="round"/>
+<path d="M252 226 l11 5.5 l-0 -11 Z" fill="#465d72" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M456 226 L694 226" fill="none" stroke="#086b64" stroke-width="6" stroke-linejoin="round"/>
+<path d="M706 226 L931.5 226" fill="none" stroke="#465d72" stroke-width="4" stroke-linejoin="round"/>
+<path d="M937 226 l-11 -5.5 l-0 11 Z" fill="#465d72" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="450" cy="226" r="9" fill="#086b64" stroke="#fbfcfe" stroke-width="2"/>
+<circle cx="700" cy="226" r="9" fill="#086b64" stroke="#fbfcfe" stroke-width="2"/>
+<text x="450" y="265" text-anchor="middle" font-size="18" font-weight="400" fill="#465d72">0</text>
+<text x="700" y="265" text-anchor="middle" font-size="18" font-weight="400" fill="#465d72">2</text>
+<text x="575" y="207" text-anchor="middle" font-size="24" font-weight="700" fill="#086b64">[0, 2]</text>
+<text x="330" y="207" text-anchor="middle" font-size="18" font-weight="400" fill="#465d72">zero space</text>
+<text x="826" y="207" text-anchor="middle" font-size="18" font-weight="400" fill="#465d72">zero space</text>
+<path d="M20 162 L950 162" fill="none" stroke="#dee7ed" stroke-width="1" stroke-linejoin="round"/>
+<text x="505" y="303" text-anchor="middle" font-size="20" font-weight="400" fill="#142947">At 2 the label changes from after to inside.</text>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+fenc
+field Fp 2
+parameters x y
+
+target image
+classifier collapse
+axis x >= 0
+axis y >= 0
+contracts 2
+  x 1..2 1..1
+  y 2..2 1..2
+
+diagram quotient
+generators 1
+  1 1
+relations 0

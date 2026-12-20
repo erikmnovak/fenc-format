@@ -1,0 +1,20 @@
+/* Import lexical rules from ../fenc.ebnf and quotient from quotient.ebnf.
+   See matrices.md and fringe.md. finite_body is the remainder of a
+   finite Fringe document after its preamble, using the target vertex
+   convention. It consumes the rest of the file. */
+
+diagram        ::= matrices | constant | fringe | quotient
+constant       ::= 'diagram' H 'constant' H natural EOL
+matrices       ::= 'diagram' H 'matrices' EOL dimensions 'maps' H natural EOL arrow*
+dimensions     ::= 'dimensions' H (dims | '(' H? dims H? ')' | empty) EOL
+dims           ::= dim (H dim)*
+dim            ::= natural ('*' positive)?
+arrow          ::= 'map' H vertex H vertex EOL matrix
+matrix         ::= 'matrix' H 'dense' EOL values*
+                 | 'matrix' H 'sparse' H natural EOL entry*
+                 | 'matrix' H 'identity' EOL
+                 | 'matrix' H 'diagonal' EOL values*
+                 | 'matrix' H 'constant' H scalar EOL
+entry          ::= positive H positive H scalar EOL
+values         ::= scalar (H scalar)* EOL
+fringe         ::= 'diagram' H 'fringe' EOL finite_body

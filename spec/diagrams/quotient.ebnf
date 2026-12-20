@@ -1,0 +1,8 @@
+/* See quotient.md. Each grade has two cell indices. Read exactly the
+   indicated counts. The last number of each relation counts its terms. */
+quotient       ::= 'diagram' H 'quotient' EOL
+                   'generators' H natural EOL birth*
+                   'relations' H natural EOL relation*
+birth          ::= positive H positive EOL
+relation       ::= positive H positive H natural EOL term*
+term           ::= positive H scalar EOL

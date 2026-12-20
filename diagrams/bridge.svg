@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="368" viewBox="0 0 970 368" role="img" aria-labelledby="title desc">
+<title id="title">Two source chains, three target labels</title>
+<desc id="desc">The arrows p to q and r to s project to a to b and b to c. There is no source arrow from p to s. The composite from a to c is multiplication by six.</desc>
+<rect width="970" height="368" fill="#fbfcfe" rx="14"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="26" y="41" text-anchor="start" font-size="22" font-weight="700" fill="#142947">Source</text>
+<text x="26" y="214" text-anchor="start" font-size="22" font-weight="700" fill="#142947">Target</text>
+<path d="M199 93 L199 184" fill="none" stroke="#788fa1" stroke-width="2" stroke-linejoin="round"/>
+<path d="M199 189 l5 -10 l-10 0 Z" fill="#788fa1" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<rect x="143" y="40" width="112" height="50" fill="#c9eee7" rx="9"/>
+<text x="199" y="71.93" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">p</text>
+<rect x="143" y="190" width="112" height="50" fill="#c9eee7" rx="9"/>
+<text x="199" y="221.93" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">a</text>
+<path d="M416 93 L513.376 185.555" fill="none" stroke="#788fa1" stroke-width="2" stroke-linejoin="round"/>
+<path d="M517 189 l-3.80351 -10.5135 l-6.88938 7.2482 Z" fill="#788fa1" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<rect x="360" y="40" width="112" height="50" fill="#dce1ff" rx="9"/>
+<text x="416" y="71.93" text-anchor="middle" font-size="21" font-weight="700" fill="#3644a5">q</text>
+<rect x="461" y="190" width="112" height="50" fill="#dce1ff" rx="9"/>
+<text x="517" y="221.93" text-anchor="middle" font-size="21" font-weight="700" fill="#3644a5">b</text>
+<path d="M618 93 L520.624 185.555" fill="none" stroke="#788fa1" stroke-width="2" stroke-linejoin="round"/>
+<path d="M517 189 l10.6929 -3.26528 l-6.88938 -7.2482 Z" fill="#788fa1" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<rect x="562" y="40" width="112" height="50" fill="#dce1ff" rx="9"/>
+<text x="618" y="71.93" text-anchor="middle" font-size="21" font-weight="700" fill="#3644a5">r</text>
+<rect x="461" y="190" width="112" height="50" fill="#dce1ff" rx="9"/>
+<text x="517" y="221.93" text-anchor="middle" font-size="21" font-weight="700" fill="#3644a5">b</text>
+<path d="M835 93 L835 184" fill="none" stroke="#788fa1" stroke-width="2" stroke-linejoin="round"/>
+<path d="M835 189 l5 -10 l-10 0 Z" fill="#788fa1" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<rect x="779" y="40" width="112" height="50" fill="#fde6ca" rx="9"/>
+<text x="835" y="71.93" text-anchor="middle" font-size="21" font-weight="700" fill="#a34410">s</text>
+<rect x="779" y="190" width="112" height="50" fill="#fde6ca" rx="9"/>
+<text x="835" y="221.93" text-anchor="middle" font-size="21" font-weight="700" fill="#a34410">c</text>
+<path d="M257 65 L351 65" fill="none" stroke="#465d72" stroke-width="3" stroke-linejoin="round"/>
+<path d="M357 65 l-12 -6 l-0 12 Z" fill="#465d72" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="307.5" y="51" text-anchor="middle" font-size="19" font-weight="400" fill="#142947">× 2</text>
+<path d="M676 65 L770 65" fill="none" stroke="#465d72" stroke-width="3" stroke-linejoin="round"/>
+<path d="M776 65 l-12 -6 l-0 12 Z" fill="#465d72" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="726.5" y="51" text-anchor="middle" font-size="19" font-weight="400" fill="#142947">× 3</text>
+<path d="M257 215 L452 215" fill="none" stroke="#465d72" stroke-width="3" stroke-linejoin="round"/>
+<path d="M458 215 l-12 -6 l-0 12 Z" fill="#465d72" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="358" y="201" text-anchor="middle" font-size="19" font-weight="400" fill="#142947">× 2</text>
+<path d="M575 215 L770 215" fill="none" stroke="#465d72" stroke-width="3" stroke-linejoin="round"/>
+<path d="M776 215 l-12 -6 l-0 12 Z" fill="#465d72" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="676" y="201" text-anchor="middle" font-size="19" font-weight="400" fill="#142947">× 3</text>
+<text x="91" y="146" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">Classifier</text>
+<path d="M199 245 V260 Q199 309 265 309 H766 Q835 309 835 260" fill="none" stroke="#086b64" stroke-width="3" stroke-linejoin="round"/>
+<path d="M835 263 L835 250" fill="none" stroke="#086b64" stroke-width="3" stroke-linejoin="round"/>
+<path d="M835 244 l-6 12 l12 0 Z" fill="#086b64" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="518" y="346" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">Composite from a to c     × 6</text>
+</g>
+</svg>

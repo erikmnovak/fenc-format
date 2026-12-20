@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="982" height="428" viewBox="0 0 982 428" role="img" aria-labelledby="title desc">
+<title id="title">Four regions and four cover maps</title>
+<desc id="desc">The signs of x and y determine a label. Starting at s, either path to top sends 1 to the column (1,1).</desc>
+<rect width="982" height="428" fill="#fbfcfe" rx="14"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="232" y="37" text-anchor="middle" font-size="23" font-weight="700" fill="#142947">Classifier on the plane</text>
+<text x="730" y="37" text-anchor="middle" font-size="23" font-weight="700" fill="#142947">Diagram on the labels</text>
+<path d="M470 28 L470 398" fill="none" stroke="#dee7ed" stroke-width="1" stroke-linejoin="round"/>
+<rect x="38" y="223" width="183" height="141" fill="#dee7ed" rx="0"/>
+<text x="129.5" y="299" text-anchor="middle" font-size="23" font-weight="700" fill="#142947">s</text>
+<rect x="221" y="223" width="183" height="141" fill="#c9eee7" rx="0"/>
+<text x="312.5" y="299" text-anchor="middle" font-size="23" font-weight="700" fill="#086b64">east</text>
+<rect x="38" y="82" width="183" height="141" fill="#fde6ca" rx="0"/>
+<text x="129.5" y="158" text-anchor="middle" font-size="23" font-weight="700" fill="#a34410">north</text>
+<rect x="221" y="82" width="183" height="141" fill="#dce1ff" rx="0"/>
+<text x="312.5" y="158" text-anchor="middle" font-size="23" font-weight="700" fill="#3644a5">top</text>
+<path d="M25 223 L426.5 223" fill="none" stroke="#142947" stroke-width="2" stroke-linejoin="round"/>
+<path d="M432 223 l-11 -5.5 l-0 11 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M221 375 L221 62.5" fill="none" stroke="#142947" stroke-width="2" stroke-linejoin="round"/>
+<path d="M221 57 l-5.5 11 l11 0 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="435" y="246" text-anchor="start" font-size="19" font-weight="400" fill="#142947">x</text>
+<text x="233" y="69" text-anchor="start" font-size="19" font-weight="400" fill="#142947">y</text>
+<text x="232" y="401" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">Zero belongs to the ≥ 0 side.</text>
+<rect x="650" y="313" width="158" height="54" fill="#dee7ed" rx="9"/>
+<text x="729" y="346.93" text-anchor="middle" font-size="21" font-weight="700" fill="#142947">s    ℚ</text>
+<rect x="506" y="191" width="158" height="54" fill="#c9eee7" rx="9"/>
+<text x="585" y="224.93" text-anchor="middle" font-size="21" font-weight="700" fill="#086b64">east    ℚ²</text>
+<rect x="790" y="191" width="158" height="54" fill="#fde6ca" rx="9"/>
+<text x="869" y="224.93" text-anchor="middle" font-size="21" font-weight="700" fill="#a34410">north    ℚ²</text>
+<rect x="650" y="69" width="158" height="54" fill="#dce1ff" rx="9"/>
+<text x="729" y="102.93" text-anchor="middle" font-size="21" font-weight="700" fill="#3644a5">top    ℚ²</text>
+<path d="M695 310 L613.461 251.216" fill="none" stroke="#142947" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M609 248 l5.70653 10.8943 l6.43282 -8.92294 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="634" y="300" text-anchor="middle" font-size="22" font-weight="700" fill="#142947">v</text>
+<path d="M761 310 L842.539 251.216" fill="none" stroke="#142947" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M847 248 l-12.1393 1.97135 l6.43282 8.92294 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="827" y="300" text-anchor="middle" font-size="22" font-weight="700" fill="#142947">w</text>
+<path d="M609 188 L690.539 129.216" fill="none" stroke="#142947" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M695 126 l-12.1393 1.97135 l6.43282 8.92294 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="634" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#142947">L</text>
+<path d="M847 188 L765.461 129.216" fill="none" stroke="#142947" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M761 126 l5.70653 10.8943 l6.43282 -8.92294 Z" fill="#142947" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="827" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#142947">S</text>
+<text x="730" y="401" text-anchor="middle" font-size="17" font-weight="400" fill="#465d72">Both paths give Lv = Sw.</text>
+</g>
+</svg>

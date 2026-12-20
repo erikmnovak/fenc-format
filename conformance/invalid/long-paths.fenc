@@ -1,0 +1,28 @@
+fenc finite
+field Q
+vertices a b c d e f
+relations 6
+  a b
+  b c
+  c f
+  a d
+  d e
+  e f
+
+target source
+classifier identity
+diagram matrices
+dimensions 1*6
+maps 6
+map a b
+matrix identity
+map b c
+matrix identity
+map c f
+matrix identity
+map a d
+matrix identity
+map d e
+matrix identity
+map e f
+matrix constant 2
