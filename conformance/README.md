@@ -9,6 +9,7 @@ Use these files to test the operations a reader implements. Each [example](../ex
 | Answer key | Examples |
 | --- | --- |
 | [basic.json](answer-keys/basic.json) | Intervals, a singleton, a lattice and an embedded Fringe diagram |
+| [product.json](answer-keys/product.json) | Interval membership, direction, exact roots, ranges and mixed parameters |
 | [finite.json](answer-keys/finite.json) | Finite orders, disconnected fibers and unused labels |
 | [plane.json](answer-keys/plane.json) | Compression, polynomial cases, a quotient and coordinate transport |
 | [large.json](answer-keys/large.json) | A long chain and two targets with 200 billion labels |
@@ -19,13 +20,17 @@ A key such as `finite/bridge` names [examples/finite/bridge.fenc](../examples/fi
 | --- | --- |
 | `size` | Number of target vertices, including unused vertices |
 | `at` | Triples `[grade, label, dimension]` |
+| `outside` | Optional tuples outside the source. Each has no label or space. |
+| `order` | Optional triples `[x, y, result]` for grades in the source. The Boolean gives the truth of $x\le_Q y$. |
 | `maps` | Tuples `[lower, upper, rank, rows]` for target comparisons |
 | `incomparable` | Optional pairs of target labels incomparable in either direction |
 | `unwitnessed` | Optional target comparisons for which no ordered pair of source grades has those labels |
 | `transport` | Optional pairs `[cell, rows]` for the isomorphism from a grid space to its representative |
 | `regions` | Optional lists of target vertices in each named Fringe region, in declaration order |
 
-A finite grade is a vertex. Other grades are arrays in parameter order, even for one parameter. A label is a name, an integer or, for `target image`, a pair of cell indices. Use exact integers and strings for nonintegral rationals. Coefficients modulo a prime use their least nonnegative representatives.
+A grade of `fenc finite` is a vertex. Other grades are arrays in parameter order, even for one parameter. A label is a name, an integer or, for `target image`, a pair of cell indices. Use exact integers and strings for fractions and [algebraic roots](../spec/domains/coordinates.md). Coefficients modulo a prime use their least nonnegative representatives.
+
+In [radius.fenc](../examples/product/radius.fenc), `[2,25]` and `[3,50]` both have label 4. The `order` queries in [product.json](answer-keys/product.json) test both directions and give `false` each time. A reader that checks only the target labels would incorrectly return an identity map.
 
 Matrices are arrays of rows. A map from dimension zero to dimension one has rows `[[]]`. A map in the opposite direction has rows `[]`. Read the column count from the source dimension. The entries use the coordinates of the file or the [quotient basis](../spec/diagrams/quotient.md#2-coordinates-and-grid-maps). For the embedded Fringe example the nonzero image uses its single row coordinate.
 

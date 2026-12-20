@@ -1,0 +1,17 @@
+fenc
+field Q
+parameters t
+
+target cells
+classifier cuts
+axis t (
+  >= root[2](-2,0,1)
+  > root[2](4,0,-4,0,1)
+  >= 14142135623730951/10000000000000000
+)
+
+diagram matrices
+dimensions 0 1 1 0
+maps 1
+map 2 3
+matrix constant -1

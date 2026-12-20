@@ -6,7 +6,7 @@
 
 ## 1. Generators and relations
 
-Write `generators` and a nonnegative count $g$. Follow it with $g$ pairs of cell indices in parameter order, one pair per record. Generator $e_i$ is born at the pair on record $i$. Distinct generators may have the same birth.
+Write `generators` and a nonnegative count $g$. Follow it with $g$ pairs of cell indices in parameter order, one pair per record. Generator $e_i$ is born at the pair on record $i$. Distinct generators may have the same birth. Both generator and relation records use increasing indices even for a [descending parameter](../classifiers/cuts.md#2-cell-indices).
 
 Next write `relations` with a nonnegative count $r$. Each of the $r$ blocks starts with two cell indices and a nonnegative term count. Each following term gives a generator index and a scalar. Require exactly the stated number of terms. Use distinct indices from 1 through $g$ in any order and coefficients nonzero in the field. Each named generator must be born weakly below the relation grade. An empty sum gives a zero relation. All grades must be in bounds. These relations are linear combinations, separate from the order relations of a poset.
 
@@ -36,7 +36,7 @@ For a cell $p$ let $a$ be its label and let $r_a$ be the grid point representing
 
 - For `target cells` the representative is $p$ itself. Use the identity.
 - For `joins` use the inverse of $M_{r_a,p}$. Both points have the same available generator and relation records. The quotient coordinates agree.
-- For `collapse` take a path in the undirected graph of contracted steps from $p$ to $r_a$. Compose forward maps on ascending steps and inverse maps on descending steps. Require every contracted map to be invertible and every such path to give the same result. One can choose a spanning tree in each component, assign the identity at its representative and propagate along the tree. Then check $T_q M_{pq}=T_p$ for every contracted step $p\to q$, including steps outside the tree.
+- For `collapse` take a path in the undirected graph of contracted steps from $p$ to $r_a$. Compose forward maps when the index increases and inverse maps when it decreases. Require every contracted map to be invertible and every such path to give the same result. One can choose a spanning tree in each component, assign the identity at its representative and propagate along the tree. Then check $T_q M_{pq}=T_p$ for every contracted step $p\to q$, including steps outside the tree.
 
 For **each** grid step $p\to q$ assign its projected arrow the matrix
 

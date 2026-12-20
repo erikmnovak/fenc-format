@@ -1,0 +1,21 @@
+fenc product
+field Q
+parameter t real [0,root[2](-2,0,1)] descending
+
+target
+vertices rim inner rest
+relations generated
+
+classifier regions
+cases 3
+case rim = t^2 == 2
+case inner = t > 1 and t^2 < 2
+case rest = t >= 0 and t <= 1
+
+diagram matrices
+dimensions 1 1 1
+maps 2
+map rim inner
+matrix constant 2
+map inner rest
+matrix constant 3

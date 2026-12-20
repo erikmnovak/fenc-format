@@ -1,0 +1,9 @@
+fenc product
+field Q
+parameter t real descending
+
+target cells
+classifier cuts
+axis t >= 1
+
+diagram constant 1

@@ -41,17 +41,35 @@ The comparison `p < q` gives `a < b` and `r < s` gives `b < c`. Transitivity giv
 - Use UTF-8 and LF or CRLF. A `#` begins a comment. Ignore blank lines and indentation. Use spaces or tabs between fields. Names and keywords are case sensitive.
 - Give one record per line. A list such as `labels (a b b c)` can continue on further lines while the parentheses are open. Use spaces between items. Counts delimit blocks. The file ends with the diagram.
 - Start indices at 1. In label lists `2..5` expands to `2 3 4 5` and `a*3` to `a a a`. In dimension lists `2*3` gives three spaces of dimension two. An empty list is `()`.
-- Use decimal integers and exact fractions such as `-2/3`. The denominator must be positive. Use integer coefficients over a prime field. [Names, numbers and comments](spec/fenc.md#lines-and-lists) have the same rules throughout the file.
+- Write integers in decimal digits and fractions with a positive denominator, as in `-2/3`. Real coordinates also admit [algebraic roots](spec/domains/coordinates.md). Use integer coefficients over a prime field. See [names, numbers and comments](spec/fenc.md#lines-and-lists).
 
 ## Source and field
 
 | First line | Original grades | After the field |
 | --- | --- | --- |
-| `fenc` | Real tuples | `parameters` and one or more distinct names |
-| `fenc lattice` | Integer tuples | `parameters` and one or more distinct names |
+| `fenc` | All real tuples, ascending on every axis | `parameters` and one or more distinct names |
+| `fenc lattice` | All integer tuples, ascending on every axis | `parameters` and one or more distinct names |
+| [`fenc product`](spec/domains/product.md) | A product of real or integer intervals | One `parameter` record per coordinate |
 | `fenc finite` | Vertices of a finite poset | `vertices` and `relations` as below |
 
-The second line is `field Q` for rational coefficients or `field Fp` followed by a prime for coefficients modulo that prime. The field does not change the grade coordinates. Compare tuples coordinatewise, in the order of the parameters.
+The second line is `field Q` for rational coefficients or `field Fp` followed by a prime for coefficients modulo that prime. The field does not change the grade coordinates.
+
+### Intervals and directions
+
+Use `fenc product` to restrict a coordinate, mix types or change the direction of comparison. For each parameter give a distinct name, `real` or `integer`, an optional interval and an optional direction. The defaults are the whole line of that type and `ascending`.
+
+```text
+fenc product
+field Fp 2
+parameter radius real [0,inf)
+parameter density integer [0,100] descending
+```
+
+Write bounds in numerical order, with no spaces. Use brackets to include an endpoint and parentheses to exclude it. Infinite bounds, written `-inf` and `inf`, must be open. Each interval must contain a value of the declared type. In a tuple, follow declaration order. Compare coordinates by $\le$ for `ascending` and $\ge$ for `descending`. Here $(1,75)$ precedes $(2,50)$. A point outside the declared intervals has no label. See [radius and density](guide/grades.md).
+
+### Exact coordinates
+
+For real bounds, thresholds, range starts and steps, use rationals or [indexed roots](spec/domains/coordinates.md). In `root[2](-2,0,1)` the coefficients in increasing degree give $t^2-2$. Number the distinct real roots in increasing numerical order from 1. The second is $\sqrt{2}$. On integer parameters use integer tokens for all four quantities.
 
 ## Target
 
@@ -81,16 +99,18 @@ Write `classifier` followed by a language name.
 
 | Form | Source | Following records |
 | --- | --- | --- |
-| [`identity`](spec/classifiers/table.md#identity) | Finite | None |
-| [`table`](spec/classifiers/table.md#table) | Finite | `labels` in source declaration order |
-| [`cuts`](spec/classifiers/cuts.md) | Real or lattice | One `axis` per parameter. With a separate target add `labels` in cell order. |
-| [`regions`](spec/classifiers/regions.md) | Real | `cases` and a count, then one `case` per polynomial condition. Require exactly one match at every grade. |
-| [`joins`](spec/classifiers/planar.md#1-joins) | Real or lattice plane | Two axes. Use the generator and relation grades in the diagram to compute each label. |
-| [`collapse`](spec/classifiers/planar.md#2-collapse) | Real or lattice plane | Two axes, then `contracts` and a count of rectangles specifying steps to contract |
+| [`identity`](spec/classifiers/table.md#identity) | `fenc finite` | None |
+| [`table`](spec/classifiers/table.md#table) | `fenc finite` | `labels` in source declaration order |
+| [`cuts`](spec/classifiers/cuts.md) | Any parameters | One `axis` per parameter. With a separate target add `labels` in cell order. |
+| [`regions`](spec/classifiers/regions.md) | Only real parameters | `cases` and a count, then one `case` per polynomial condition. Require exactly one match at each grade in the source. |
+| [`joins`](spec/classifiers/planar.md#1-joins) | Two parameters | Two axes. Use the generator and relation grades in the diagram to compute each label. |
+| [`collapse`](spec/classifiers/planar.md#2-collapse) | Two parameters | Two axes, then `contracts` and a count of rectangles specifying steps to contract |
 
 ### Axes and label lists
 
-Read `axis t >= 0 > 2` as two tests. Add 1 to the number of successful tests to find the cell index. Here the cells have $t<0$, $0\le t\le 2$ and $t>2$, respectively. Each test must imply the preceding one strictly. Use integer thresholds on a lattice. With no tests the axis has one cell.
+Use `>=` and `>` on ascending axes, `<=` and `<` on descending axes. For a grade in the source, add 1 to the number of successful tests to find the cell index. On the real line `axis t >= 0 > 2` gives $t<0$, $0\le t\le 2$ and $t>2$, respectively. On the density axis above, `axis density <= 50` gives 51 through 100 in cell 1 and 0 through 50 in cell 2.
+
+Each test must imply the preceding one strictly on the declared interval. Every cell must be nonempty, including the first and last. With no tests the axis has one cell.
 
 For several parameters take the product of the axis chains, with the last index changing fastest. In [diamond.fenc](examples/plane/diamond.fenc) the first two items have negative $x$ and the last two have nonnegative $x$.
 
@@ -151,7 +171,7 @@ axis y range 1 1 199999
 diagram constant 1
 ```
 
-After `range` give the first threshold, the positive step and the number of tests. A count of $m$ gives $m+1$ cells. [Ranges, joins and contractions](guide/large.md) shows how to compute individual maps when dimensions also change.
+After `range` give the first threshold, the positive step and the number of tests. On an ascending axis add the step and use `>=`. On a descending axis subtract the step and use `<=`. For example, `range 4 2 2` on a descending axis means `<= 4 <= 2`. A count of $m$ gives $m+1$ cells. [Ranges, joins and contractions](guide/large.md) shows how to compute individual maps when dimensions also change.
 
 ## Validity and evaluation
 

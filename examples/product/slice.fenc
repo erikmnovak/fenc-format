@@ -1,0 +1,13 @@
+fenc product
+field Q
+parameter t real [root[1](-2,0,1),root[2](-2,0,1)] descending
+parameter z integer
+
+target cells
+classifier cuts
+axis t <= root[1](-1,0,0,1) < 1
+axis z
+
+diagram matrices
+dimensions 0 1 0
+maps 0

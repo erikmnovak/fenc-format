@@ -1,0 +1,17 @@
+fenc product
+field Fp 2
+parameter r real [0,root[2](-2,0,1))
+parameter k integer (-inf,5] descending
+
+target image
+classifier collapse
+axis r >= 1
+axis k < 5
+contracts 1
+  k 2..2 1..2
+
+diagram quotient
+generators 2
+  1 1
+  2 1
+relations 0

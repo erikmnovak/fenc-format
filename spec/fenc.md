@@ -30,7 +30,7 @@ Read the following four parts in order. There is one source, one target, one cla
 
 | Part | Opening record | What follows |
 | --- | --- | --- |
-| Source and field | `fenc`, `fenc lattice` or `fenc finite` | `field Q` or `field Fp` *p*, then parameters or a finite order |
+| [Source and field](README.md#source-grading-domains) | `fenc`, `fenc lattice`, `fenc product` or `fenc finite` | `field Q` or `field Fp` *p*, then parameters or a finite order |
 | [Target](target.md) | `target`, `target source`, `target cells` or `target image` | Only plain `target` takes a vertex declaration and a relations record |
 | [Classifier](README.md#classifiers) | `classifier` and a language name | The rule for assigning labels to grades |
 | [Diagram](README.md#diagrams) | `diagram` and a language name | The spaces and structure maps on the target |
@@ -41,18 +41,18 @@ The target may use data written later. For example, in [joins.fenc](../examples/
 
 | Target | Source and classifier | Diagram |
 | --- | --- | --- |
-| `target` with declared or generated relations | Finite with `table`, real or lattice with `cuts` and assignments, real with `regions` | `matrices`, `constant` or `fringe` |
-| `target source` | Finite with `identity` | `matrices`, `constant` or `fringe` |
-| `target cells` | Real or lattice with `cuts` and no assignments | `matrices`, `constant` or `fringe`. For two parameters also `quotient` |
-| `target image` | Real or lattice with two parameters and `joins` or `collapse` | `quotient` |
+| `target` with declared or generated relations | `fenc finite` with `table`, any parameters with `cuts` and assignments, or only real parameters with `regions` | `matrices`, `constant` or `fringe` |
+| `target source` | `fenc finite` with `identity` | `matrices`, `constant` or `fringe` |
+| `target cells` | Any parameters with `cuts` and no assignments | `matrices`, `constant` or `fringe`. For two parameters also `quotient` |
+| `target image` | Two parameters with `joins` or `collapse` | `quotient` |
 
-The table lists all combinations of the languages defined here. See the [index](README.md) for each grammar. Language names are case sensitive.
+The table lists all combinations of the languages defined here. Parameters come from `fenc`, `fenc lattice` or [`fenc product`](domains/product.md). The last form allows real and integer parameters in the same file. See the [index](README.md) for each grammar. Language names are case sensitive.
 
 ### Lines and lists
 
 Use UTF-8 without a byte order mark or NUL. End lines with LF or CRLF. The final line ending is optional. Discard the first `#` on each line and everything after it. Outside comments use printable ASCII, spaces, tabs and the stated line endings. Trim spaces and tabs at each end and ignore empty lines.
 
-A nonempty line gives one record. In a parenthesized list or `case` formula, join subsequent lines with one space while parentheses remain open. Open the parentheses on the first line of the record. Close each opening parenthesis. Lists have one pair around the whole list, no commas and no nesting. The expression language of a formula and the [Fringe body](diagrams/fringe.md) have their own parentheses.
+A nonempty line gives one record. In a parenthesized list or `case` formula, join subsequent lines with one space while parentheses remain open. Open the parentheses on the first line of the record and close each opening parenthesis. Lists have one pair around the whole list. Separate items by whitespace and do not nest lists. An [interval](domains/product.md) or a [root](domains/coordinates.md) is a single token. Its punctuation never opens or closes a list or continues a record. The expression language of a formula and the [Fringe body](diagrams/fringe.md) have their own parentheses.
 
 Separate consecutive fields with spaces or tabs. Keep a number, an identifier, a range such as `2..7` and a repetition such as `a*3` each in one token. Counts refer to logical records before any ranges or repetitions expand unless the record defines a list length. Count list elements after expansion. All indices start at 1.
 
@@ -62,7 +62,7 @@ A name begins with an ASCII letter or underscore and continues with ASCII letter
 
 Unsigned numbers use decimal digits. Leading zeros are allowed. A signed integer may begin with `+` or `-`. A rational is a signed integer or a signed numerator followed by `/` and a positive unsigned denominator. Use exact values. For example, `1/10` is rational and `0.1` is invalid. No fixed machine word size limits the meaning of an integer.
 
-`field Q` uses rational coefficients. In `field Fp` *p*, require a prime $p$ and integer coefficients. Reduce them modulo $p$ before testing zero, invertibility or equality. The field controls linear algebra only. Axis cuts and polynomial constants retain their exact meanings even over a finite field.
+`field Q` uses rational coefficients. In `field Fp` *p*, require a prime $p$ and integer coefficients. Reduce them modulo $p$ before testing zero, invertibility or equality. The field controls linear algebra only. Evaluate [real coordinates](domains/coordinates.md) and polynomial tests over the reals. In particular, never reduce the coefficients of a root polynomial modulo $p$.
 
 ## 3. Validity
 
@@ -90,6 +90,8 @@ There are three different comparisons one can make between files.
 
 Compare the selected forms and their data after parsing, expanding list shorthand and interpreting scalars. Ignore comments, layout and equivalent spellings of numbers. Preserve names, declaration order, intermediate assignments and the selected source, target, classifier and diagram forms. Compare declared orders by their closures, axes by their expanded tests, maps by endpoints and matrices by entries.
 
+For `fenc product` fill in omitted intervals and directions with their [defaults](domains/product.md#1-parameters-and-intervals). Preserve each parameter type, direction, endpoint and inclusion flag. Compare finite bounds and thresholds by exact value. Preserve the comparison operator of each test. Thus `> 2` and `>= 3` on integers give the same subset but different stored tests.
+
 Compare formulas as parsed expressions. Preserve the sequence of cases, contractions, generators and relations. Within a linear relation compare coefficients by generator index. Within an embedded Fringe body use its presentation equality. Identical bytes are sufficient but unnecessary.
 
 ### Isomorphism of encodings
@@ -100,6 +102,8 @@ Fix a source and a field. For $(P,\pi,N)$ and $(P',\pi',N')$ require an order is
 B_a:N_a\longrightarrow N'_{h(a)},\qquad
 B_bN_{ab}=N'_{h(a),h(b)}B_a\quad(a\le b).
 ```
+
+The source here consists of the grades and their order. For instance, `fenc` with `parameters t` and `fenc product` with `parameter t real` give the same source, though their stored forms differ. Restricting the line to a ray changes the set of grades. Reversing the whole line changes its order.
 
 For example, the [implicit](../examples/plane/joins.fenc) and [explicit](../examples/plane/explicit.fenc) descriptions of a diagram on five labels give isomorphic encodings. Their classifier and diagram forms differ, so their stored data differ. The [conversion](../guide/large.md#writing-the-same-encoding-explicitly) identifies each label and matrix.
 

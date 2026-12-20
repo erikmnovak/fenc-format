@@ -4,11 +4,11 @@
 
 ## Identity
 
-After `target source` write `classifier identity` with no data. Every grade keeps its own label. The order, including isolated vertices, stays the same.
+With `fenc finite` and `target source` write `classifier identity` with no data. Every grade keeps its own label. The order, including isolated vertices, stays the same.
 
 ## Table
 
-For a finite source and a separate `target`, write `classifier table` and supply an assignment. In [bridge.fenc](../../examples/finite/bridge.fenc) the source order of declaration is `p q r s`.
+For `fenc finite` and a separate `target`, write `classifier table` and supply an assignment. In [bridge.fenc](../../examples/finite/bridge.fenc) the source order of declaration is `p q r s`.
 
 ```text
 classifier table

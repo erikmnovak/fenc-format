@@ -1,0 +1,9 @@
+fenc product
+field Q
+parameter t integer [0,3/2]
+
+target cells
+classifier cuts
+axis t
+
+diagram constant 1

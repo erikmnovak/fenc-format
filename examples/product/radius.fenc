@@ -1,0 +1,21 @@
+fenc product
+field Fp 2
+parameter radius real [0,inf)
+parameter density integer [0,100] descending
+
+target cells
+classifier cuts
+axis radius >= root[2](-2,0,1)
+axis density <= 50
+
+diagram matrices
+dimensions 0 1 1 2
+maps 2
+map 2 4
+matrix dense
+  1
+  0
+map 3 4
+matrix dense
+  0
+  1

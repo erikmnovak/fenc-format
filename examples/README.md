@@ -12,6 +12,20 @@ Every link below opens a complete file. The [manual](../FORMAT.md) describes the
 | [fringe.fenc](basic/fringe.fenc) | A finite Fringe presentation gives the same diagram as the interval file. |
 | [lattice.fenc](basic/lattice.fenc) | Two nonzero maps compose to zero modulo 3. |
 
+## Intervals, directions and exact thresholds
+
+[Radius and density](../guide/grades.md) follows a map from one grade to another on a product of a real interval and an integer interval.
+
+| File | What to check |
+| --- | --- |
+| [radius.fenc](product/radius.fenc) | The radius increases and the density decreases. The radius cut is exactly $\sqrt{2}$. |
+| [roots.fenc](product/roots.fenc) | Two polynomials specify the same root. A nearby rational gives a separate cut on the full real line. |
+| [slice.fenc](product/slice.fenc) | Two descending tests isolate $t=1$ for every integer $z$. One writes 1 as a root of a cubic. |
+| [levels.fenc](product/levels.fenc) | A descending range divides six integers into three pairs. The second parameter has only one value. |
+| [regions.fenc](product/regions.fenc) | One polynomial case holds only at the included endpoint of a descending real interval. |
+| [joins.fenc](product/joins.fenc) | An algebraic range on a descending axis and an integer range give nine cells and five labels. |
+| [collapse.fenc](product/collapse.fenc) | Decreasing the integer parameter advances the cell index along a contracted step. |
+
 ## Finite sources
 
 | File | What to check |

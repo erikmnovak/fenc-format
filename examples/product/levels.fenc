@@ -1,0 +1,17 @@
+fenc product
+field Q
+parameter height integer [1,6] descending
+parameter time real [0,0] ascending
+
+target
+vertices start middle finish
+relations generated
+
+classifier cuts
+axis height range 4 2 2
+axis time
+labels start middle finish
+
+diagram matrices
+dimensions 0 1 0
+maps 0

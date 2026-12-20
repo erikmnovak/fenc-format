@@ -67,6 +67,7 @@ For a direct comparison of the two ways to store an encoding, see [the same five
 
 | Question | Guide |
 | --- | --- |
+| How do we specify which grades exist and which way each parameter runs? | [Radius and density](guide/grades.md) |
 | How do the maps on a finite poset determine all the other maps? | [Paths and comparisons](guide/paths.md) |
 | What does Fenc add to a finite Fringe presentation? | [Fringe and Fenc](guide/fringe.md) |
 | How can we remove labels and preserve the module? | [A compression from five labels to three](guide/compression.md) |

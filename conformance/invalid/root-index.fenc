@@ -1,0 +1,9 @@
+fenc product
+field Q
+parameter t real
+
+target cells
+classifier cuts
+axis t >= root[3](4,0,-4,0,1)
+
+diagram constant 1

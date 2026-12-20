@@ -19,9 +19,15 @@ For example, [joins.fenc](../examples/plane/joins.fenc) and [explicit.fenc](../e
 - Use a table or assignments after cuts when the same label occurs in several disconnected parts of the source. A `collapse` label always comes from a connected component of grid steps.
 - Use `joins` when the intended classifier is exactly the join of the prescribed birth grades, including the bottom. Do not discard zero relations or insert redundant ones without rechecking the image. Use `collapse` when the intended labels and maps satisfy the tests below.
 
-Keep integral counts and rational thresholds exact. A decimal threshold supplied as the exact value $0.1$ becomes `1/10`. A rounded measurement or a binary approximation alone does not establish that intended fraction. Preserve whether a boundary point belongs to the lower or the upper cell.
-
 Use ranges, repetitions and rectangular records when they reproduce the desired data exactly. For `diagram matrices` compute the [target covers](orders.md#finding-covers) before emitting blocks. Choose the matrix form after reducing coefficients in the field. A sparse matrix with no triples can express a zero map between positive dimensions.
+
+## Writing the source and its cuts
+
+Recover the domain on which the classifier actually assigns labels. For instance, suppose a lookup uses the largest listed value at most $r$ in the list `0 2 5`. It gives no result below 0 and keeps the last label above 5. Write `parameter r real [0,inf)` and `axis r >= 2 >= 5`. The first value is a source bound. Repeating it as a cut would introduce an empty cell. Ending the interval at 5 would lose grades. If the lookup is defined only through 5, use `[0,5]` instead.
+
+If a lookup works internally with the negative of a coordinate, convert the bounds and tests back before writing them. For example, $-d\ge -50$ becomes `<= 50` on a descending parameter `d`. Use increasing cell indices for the label list, generator births and contraction spans. If the original grid numbers cells with the first index changing fastest, permute the assignments into [file order](../spec/target.md#1-vertices-and-declared-relations). When the cells are themselves the labels, carry this permutation through the diagram as well.
+
+Keep counts and thresholds exact. A decimal threshold supplied as the exact value $0.1$ becomes `1/10`. A binary approximation alone does not establish that intended fraction. For an [algebraic root](../spec/domains/coordinates.md), clear rational denominators in the polynomial, list the integer coefficients in increasing degree and count the distinct real roots strictly below the intended value. Add one to obtain the index. Preserve whether the boundary itself passes each test.
 
 ## Exporting a partition of a grid
 
@@ -57,6 +63,8 @@ B_b N_{ab}=N'_{h(a),h(b)} B_a.
 For valid diagrams it suffices to check a generating set of target comparisons. The intermediate changes of basis cancel in every composite. If the two constructions chose different representatives, [transport](quotients.md#which-coordinates-does-the-answer-use) can supply the $B_a$. Use the same $B_a$ on every incident arrow. Matching dimensions and ranks does not prove this equation.
 
 ## Testing a writer
+
+Check the [source queries](../conformance/answer-keys/product.json) at included and excluded endpoints and at coordinates that fail the declared type. Compare the order of grades even when their labels coincide. For a cut, check the threshold itself and points on each side that lie in the source. On an integer axis use the adjacent integers. On a real axis distinguish equal algebraic values from arbitrarily close distinct values.
 
 On small grids, reconstruct components independently and compare every cell, every increasing step and every target comparison. Test isolated labels, zero spaces, repeated contractions and paths with different witnesses. The [plane answer key](../conformance/answer-keys/plane.json) includes changes of coordinates as well as labels and matrices.
 

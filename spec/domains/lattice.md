@@ -13,3 +13,5 @@ parameters z
 With $d$ names the source is all of $\mathbb Z^d$ in parameter order. Compare grades coordinatewise, including negative coordinates. Use [cuts](../classifiers/cuts.md) or, in dimension two, a [planar classifier](../classifiers/planar.md). Every threshold, range start and range step must be an integer token.
 
 On the integer line, `axis z >= -1 > 2` gives the three sets $z\le -2$, $-1\le z\le 2$ and $z\ge 3$. The two tests `> 2` and `>= 3` are identical on this domain. Using both in one axis would leave an empty cell and is invalid.
+
+Use [`fenc product`](product.md) to restrict a coordinate to an interval, reverse its order or include real parameters.

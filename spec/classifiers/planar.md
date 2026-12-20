@@ -2,7 +2,9 @@
 
 [Grammar](planar.ebnf) · [Axes](cuts.md) · [Quotient diagram](../diagrams/quotient.md)
 
-With `target image` give exactly two real or integer parameters. Both classifiers below read [axis records](cuts.md#1-axes) in parameter order. Write $G$ for the resulting finite cell grid. A grade first selects its cell $p=(i,j)$, then the classifier assigns a representative $f(p)$ in $G$. This pair is the label. The target is the image of $f$. A label can be recognized by $f(p)=p$.
+With `target image` give exactly two parameters. Either can be [real or integer, ascending or descending](../domains/product.md). Both classifiers below read [axis records](cuts.md#1-axes) in parameter order. Write $G$ for the resulting finite cell grid. A grade first selects its cell $p=(i,j)$, then the classifier assigns a representative $f(p)$ in $G$. This pair is the label. The target is the image of $f$. A label can be recognized by $f(p)=p$.
+
+All grid comparisons, joins and contractions use **cell indices** in increasing order. In [joins on a descending real axis](../../examples/product/joins.fenc), decreasing $t$ from 4 to $\sqrt{2}$ advances the first index from 1 to 3. In [a contraction on a descending integer axis](../../examples/product/collapse.fenc), the step from $k=5$ to $k=4$ advances the second index from 1 to 2.
 
 Generate the target order by projecting the unit steps of the grid through $f$, omitting loops and taking reflexive and transitive closure. Reject any cycle through distinct labels. The [quotient diagram](../diagrams/quotient.md) supplies the spaces at representatives and the maps. Both classifiers use the same axes as the diagram.
 

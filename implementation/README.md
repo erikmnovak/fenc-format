@@ -10,7 +10,7 @@ These pages give algorithms for reading, checking and writing encodings. The [sp
 
 | Task | Method |
 | --- | --- |
-| Read records and find the label of a grade | [Reading and classification](reading.md) covers lists, cuts, regions and joins. |
+| Read records and find the label of a grade | [Reading and classification](reading.md) covers lists, source intervals, exact roots, cuts, regions and joins. |
 | Compare labels, recover covers or check a diagram | [Finite orders and diagrams](orders.md) covers declared and generated orders, matrices, constant diagrams and finite Fringe presentations. |
 | Compute a quotient space or a map | [Quotient coordinates and transport](quotients.md) gives the elimination order and changes of basis. |
 | Interpret any planar contraction | [Components and projected paths](collapse.md) gives a reference algorithm and a search for a single comparison. |
@@ -34,6 +34,8 @@ map_at(x, y)
 ```
 
 A request for `target_map(a, b)` has its own conditions. Both arguments must be labels and $a\le b$ must hold in the target. A request outside the order has no structure map. Returning a zero matrix would say something different.
+
+For [products of intervals](../spec/domains/product.md), check every coordinate against its type and bounds. Use the declared directions to compare grades. In [radius.fenc](../examples/product/radius.fenc) the points $(2,25)$ and $(3,50)$ both have label 4, but neither precedes the other. Even a correct target lookup would give the wrong answer to this source query if the comparison were omitted.
 
 In [bridge.fenc](../examples/finite/bridge.fenc), the source consists of $p<q$ and $r<s$. The labels are $a,b,b,c$ respectively. The target map from $a$ to $c$ is $[3][2]=[6]$, even though no ordered source pair has those labels. There is no source map from $p$ to $s$. Looking for two source grades to answer every target query would fail here.
 

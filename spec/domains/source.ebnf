@@ -1,7 +1,14 @@
-/* Import field, names_list and H from ../fenc.ebnf and finite_order
-   from ../target.ebnf. See real.md, lattice.md and finite.md. */
-source         ::= real | lattice | finite
+/* Import field, name, names_list, coordinate and H from ../fenc.ebnf
+   and finite_order from ../target.ebnf. See real.md, lattice.md,
+   product.md and finite.md. Intervals contain no whitespace. */
+source         ::= real | lattice | product_source | finite
 real           ::= 'fenc' EOL field parameters
 lattice        ::= 'fenc' H 'lattice' EOL field parameters
+product_source ::= 'fenc' H 'product' EOL field parameter+
 finite         ::= 'fenc' H 'finite' EOL field finite_order
 parameters     ::= 'parameters' H names_list EOL
+parameter      ::= 'parameter' H name H ('real' | 'integer')
+                   (H interval)? (H ('ascending' | 'descending'))? EOL
+interval       ::= lower_bound ',' upper_bound
+lower_bound    ::= ('[' | '(') coordinate | '(-inf'
+upper_bound    ::= coordinate (']' | ')') | 'inf)'

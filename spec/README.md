@@ -22,7 +22,10 @@ Start with the [four parts and allowed combinations](fenc.md#2-records). The [fi
 | --- | --- | --- | --- |
 | [`fenc`](domains/real.md) | Real tuples ordered coordinatewise | [Source](domains/source.ebnf) | [Interval](../examples/basic/interval.fenc) |
 | [`fenc lattice`](domains/lattice.md) | Integer tuples ordered coordinatewise | [Source](domains/source.ebnf) | [Integer cuts](../examples/basic/lattice.fenc) |
+| [`fenc product`](domains/product.md) | Products of real and integer intervals, with a direction for each parameter | [Source](domains/source.ebnf) | [Radius and density](../examples/product/radius.fenc) |
 | [`fenc finite`](domains/finite.md) | Any finite poset | [Source](domains/source.ebnf), [order](target.ebnf) | [Two chains](../examples/finite/bridge.fenc) |
+
+See [exact coordinates](domains/coordinates.md) for rational values and indexed roots of integer polynomials in real bounds, cuts and ranges. [Two cuts at the same root](../examples/product/roots.fenc) isolate a single irrational grade.
 
 ## Classifiers
 
@@ -30,7 +33,7 @@ Start with the [four parts and allowed combinations](fenc.md#2-records). The [fi
 | --- | --- | --- | --- |
 | [`identity`](classifiers/table.md#identity) | Keep the finite source | [Classifier](classifiers/classifier.ebnf) | [Six vertices](../examples/finite/identity.fenc) |
 | [`table`](classifiers/table.md#table) | One label per finite source vertex | [Classifier](classifiers/classifier.ebnf) | [20,000 vertices](../examples/large/chain.fenc) |
-| [`cuts`](classifiers/cuts.md) | One cell per tuple of axis indices, with optional relabeling | [Classifier](classifiers/classifier.ebnf) | [Diamond](../examples/plane/diamond.fenc) |
+| [`cuts`](classifiers/cuts.md) | Tests and ranges in each axis direction, with optional relabeling | [Classifier](classifiers/classifier.ebnf) | [Descending levels](../examples/product/levels.fenc) |
 | [`regions`](classifiers/regions.md) | A partition defined by polynomial conditions on real grades | [Classifier](classifiers/classifier.ebnf) | [Strip](../examples/plane/strip.fenc) |
 | [`joins`](classifiers/planar.md#1-joins) | Join of generator and relation grades below a cell, including the bottom | [Planar](classifiers/planar.ebnf) | [Five labels](../examples/plane/joins.fenc) |
 | [`collapse`](classifiers/planar.md#2-collapse) | Components of contracted steps in a planar grid | [Planar](classifiers/planar.ebnf) | [Parallel chains](../examples/large/merge.fenc) |

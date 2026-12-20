@@ -9,8 +9,8 @@ cuts           ::= 'classifier' H 'cuts' EOL axes assignment?
 axes           ::= axis+
 axis           ::= 'axis' H name (H (tests | '(' H? tests H? ')' | progression))? EOL
 tests          ::= test (H test)*
-test           ::= ('>=' | '>') H rational
-progression    ::= 'range' H rational H rational H positive
+test           ::= ('>=' | '>' | '<=' | '<') H coordinate
+progression    ::= 'range' H coordinate H coordinate H positive
 assignment     ::= stage* labels
 stage          ::= 'through' H positive EOL labels
 labels         ::= 'labels' H (items | '(' H? items H? ')' | empty) EOL
