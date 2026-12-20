@@ -22,14 +22,13 @@ If $d>b$, ascend on the left from row $b$ to row $d$ and cross right. This leave
 
 Conversely, suppose both inequalities hold throughout. Add one column at a time. The first column is a chain. Adding a column cannot identify two old labels, since the contacts form a matching. The labels shared by the two boundary columns have the same relative order on both sides, as witnessed by their contact rows.
 
-Consider a path that leaves the old columns at a boundary label $X$, uses the new column and first returns to an old label $Y$. It can return only at a shared label. If it starts by ascending from a shared label, it follows the shared order. Otherwise it crosses right at a row $i$ in $X$. Then
+Consider a path that leaves the old columns at a boundary label $X$, uses the new column and first returns to an old label $Y$. It can return only at a shared label. If it starts by ascending from a shared label, it follows the shared order. Otherwise it crosses right at a row $i$ in $X$. Write $[a,b]$ and $[c,d]$ for the left and right chains of $Y$. The path reaches $Y$ by ascending in the new column, so $i\le d$. The endpoint test gives
 
 ```math
-i\le \operatorname{top}_{\rm right}(Y)
- \le \operatorname{top}_{\rm left}(Y).
+i\le d\le b.
 ```
 
-Thus $X$ lies at or below $Y$ on the old boundary. If $X=Y$, then $i$ is also at least the old bottom of $Y$, hence at least its new bottom. The whole excursion stays in $Y$. If $X\ne Y$, replace the excursion by a strict ascent on the old boundary. A cycle through distinct labels would give one in the old columns or within the new column. Induction rules out both.
+Thus $X$ lies at or below $Y$ on the old boundary. If $X=Y$, then $c\le a\le i$. The crossing lands in $Y$ and the whole excursion stays there. If $X\ne Y$, replace the excursion by a strict ascent on the old boundary. A cycle through distinct labels would give one in the old columns or within the new column. Induction rules out both.
 
 ## Transport inside a component
 
